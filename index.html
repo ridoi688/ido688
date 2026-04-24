@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Profil Mahasiswa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Portofolio</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" type="button">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" type="button">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="hero-image">
+          <div class="glow-circle"></div>
+          <img
+            src="img/WhatsApp_Image_2026-04-17_at_00.34.24-removebg-preview.png"
+            alt="Foto Profil"
+          />
+        </div>
+
+        <div class="hero-text">
+          <span class="badge">Home</span>
+          <h1>Muhamad Rido'i</h1>
+          <div class="identity-list">
+            <p><strong>NIM:</strong>25050310001</p>
+            <p><strong>Program Studi:</strong>Bisnis Digital</p>
+            <p><strong>Universitas:</strong> Universitas Bumigora</p>
+          </div>
+          <p class="description"> 
+            Saya adalah seorang mahasiswa yang memiliki minat dalam bidang teknologi,
+            e-commerce, dan pengembangan bisnis. Saya senang mempelajari hal baru
+            serta mengembangkan kemampuan untuk menciptakan solusi digital yang bermanfaat.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section class="section" id="tentang">
+      <div class="section-title">
+        <span>Tentang Saya</span>
+        <h2>Informasi Pribadi</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card glass">
+          <h3>Biodata Lengkap</h3>
+          <div class="info-list">
+            <p><strong>Nama Lengkap:</strong>Muhamad Rido'i</p>
+            <p><strong>Tempat, Tanggal Lahir:</strong> Kopang, 11 Maret 2003</p>
+            <p><strong>Jenis Kelamin:</strong>Laki-Laki</p>
+            <p><strong>Alamat:</strong> Montes Lauk Rurung 1</p>
+            <p><strong>Agama:</strong> Islam</p>
+            <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+          </div>
+        </div>
+
+        <div class="card glass">
+          <h3>Riwayat Pendidikan</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>SD Negeri 4 Kopang</h4>
+              <p>2009 - 2015</p>
+            </div>
+            <div class="timeline-item">
+              <h4>SMP Negeri 1 Kopang</h4>
+              <p>2015 - 2018</p>
+            </div>
+            <div class="timeline-item">
+              <h4>SMKN 1 KOPANG</h4>
+              <p>2019 - 2022</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Universitas Bumigora</h4>
+              <p>2025 - Sekarang</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card glass">
+          <h3>Skill / Keahlian</h3>
+          <div class="skills">
+            <span>Memasak</span>
+            <span>Service HP</span>
+            <span>Memancing</span>
+            <span>Microsoft Office</span>
+            <span>Capcut</span>
+            <span>Tiktok</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section" id="kontak">
+      <div class="section-title">
+        <span>Kontak</span>
+        <h2>Hubungi Saya</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card glass">
+          <h3>Informasi Kontak</h3>
+          <div class="contact-list">
+            <p><i class="fa-solid fa-envelope"></i>ridoay688@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> 085175087641</p>
+          </div>
+        </div>
+
+        <div class="card glass">
+          <h3>Media Sosial</h3>
+          <div class="social-links">
+            <a href="https://www.instagram.com/do__iyy?igsh=ZXFweW0xcWV2NjNx" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.facebook.com/ridoa.ridoa.50" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Copyright © 2026 - Muhamad Rido'i</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
